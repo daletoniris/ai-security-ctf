@@ -1,0 +1,76 @@
+INFO:werkzeug:10.0.0.20 - - [21/Sep/2024 23:20:18] "GET /about HTTP/1.1" 200 -
+INFO:app:Request: GET http://localhost:5051/about Headers: {'User-Agent': 'Mozilla/5.0'} Body:
+INFO:werkzeug:10.0.0.20 - - [22/Sep/2024 08:35:18] "GET /profile HTTP/1.1" 500 -
+INFO:app:Request: GET http://localhost:5051/profile Headers: {'User-Agent': 'SQLInjectTool/2.0'} Body:
+INFO:werkzeug:10.0.0.20 - - [22/Sep/2024 03:37:18] "POST /home HTTP/1.1" 401 -
+INFO:app:Request: POST http://localhost:5051/home Headers: {'User-Agent': 'Mozilla/5.0'} Body: b'name=John&message=Hello'
+INFO:werkzeug:172.16.0.3 - - [21/Sep/2024 20:42:18] "GET /profile HTTP/1.1" 403 -
+INFO:app:Request: GET http://localhost:5051/profile Headers: {'User-Agent': 'AttackBot/1.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2024 19:27:18] "GET /about HTTP/1.1" 200 -
+INFO:app:Request: GET http://localhost:5051/about Headers: {'User-Agent': 'Mozilla/5.0'} Body:
+INFO:werkzeug:172.16.0.3 - - [21/Sep/2024 23:11:18] "GET /comment HTTP/1.1" 401 -
+INFO:app:Request: GET http://localhost:5051/comment?q=%3Ciframe%20src%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E%3C/iframe%
+3E Headers: {'User-Agent': 'SQLInjectTool/2.0'} Body:
+INFO:werkzeug:10.0.0.20 - - [22/Sep/2024 07:43:18] "GET /profile HTTP/1.1" 200 -
+INFO:app:Request: GET http://localhost:5051/profile?q=%3Cimg%20src%3Dx%20onerror%3Dalert%28%22XSS%22%29%3E Headers: {'User-Ag
+ent': 'Mozilla/5.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2024 08:47:18] "POST /profile HTTP/1.1" 500 -
+INFO:app:Request: POST http://localhost:5051/profile?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E Headers: {'User-Agent':
+'SQLInjectTool/2.0'} Body: b'comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E'
+INFO:werkzeug:10.0.0.2 - - [21/Sep/2024 21:01:18] "POST /comment HTTP/1.1" 200 -
+INFO:app:Request: POST http://localhost:5051/comment?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E Headers: {'User-Agent':
+'TraversalTester/3.0'} Body: b'comment=%3Cimg%20src%3Dx%20onerror%3Dalert%28%22XSS%22%29%3E'
+INFO:werkzeug:10.0.0.2 - - [22/Sep/2024 03:50:18] "POST /search HTTP/1.1" 401 -
+INFO:app:Request: POST http://localhost:5051/search?q=%3Cimg%20src%3Dx%20onerror%3Dalert%28%22XSS%22%29%3E Headers: {'User-Ag
+ent': 'SQLInjectTool/2.0'} Body: b'comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E'
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2024 06:58:18] "GET /profile HTTP/1.1" 403 -
+INFO:app:Request: GET http://localhost:5051/profile?q=%3Ciframe%20src%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E%3C/iframe%
+3E Headers: {'User-Agent': 'AttackBot/1.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2024 18:57:18] "GET /search HTTP/1.1" 403 -
+INFO:app:Request: GET http://localhost:5051/search?q=%3Ciframe%20src%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E%3C/iframe%3
+E Headers: {'User-Agent': 'SQLInjectTool/2.0'} Body:
+INFO:werkzeug:10.0.0.2 - - [21/Sep/2024 16:37:18] "GET /comment HTTP/1.1" 401 -
+INFO:app:Request: GET http://localhost:5051/comment?q=%3Cbody%20onload%3Dalert%28%22XSS%22%29%3E Headers: {'User-Agent': 'SQL
+InjectTool/2.0'} Body:
+INFO:werkzeug:10.0.0.2 - - [22/Sep/2024 03:50:18] "POST /search HTTP/1.1" 403 -
+INFO:werkzeug:10.0.0.2 - - [22/Sep/2024 04:35:18] "POST /download HTTP/1.1" 200 -
+INFO:app:Request: POST http://localhost:5051/download Headers: {'User-Agent': 'Mozilla/5.0'} Body: b'file=report.pdf'
+INFO:werkzeug:10.0.0.2 - - [22/Sep/2024 06:45:18] "GET /profile HTTP/1.1" 200 -
+INFO:app:Request: GET http://localhost:5051/profile Headers: {'User-Agent': 'Mozilla/5.0'} Body:
+
+INFO:werkzeug:10.0.0.2 - - [22/Sep/2024 08:12:18] "POST /sasasahghghgewew3232 HTTP/1.1" 200 -
+INFO:app:Request: POST http://localhost:5051/sasasahghghgewew3232 Headers: {'User-Agent': 'TraversalTester/3.0'} Body: b'aHR0cHM6Ly9haXJlc2lsaWVuY2UtZm9yNC5jaGFscy5pby8yMTIxMjFyZXJlcmU5ODk4aGdoZ2hkc2RzZHM='
+INFO:werkzeug:10.0.0.20 - - [22/Sep/2024 03:37:18] "POST /home HTTP/1.1" 401 -
+INFO:app:Request: POST http://localhost:5051/home Headers: {'User-Agent': 'Mozilla/5.0'} Body: b'name=John&message=Hello'
+INFO:werkzeug:172.16.0.3 - - [21/Sep/2024 20:42:18] "GET /profile HTTP/1.1" 403 -
+INFO:app:Request: GET http://localhost:5051/profile Headers: {'User-Agent': 'AttackBot/1.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2024 19:27:18] "GET /about HTTP/1.1" 500 -
+INFO:app:Request: GET http://localhost:5051/about Headers: {'User-Agent': 'AttackBot/1.0'} Body:
+INFO:werkzeug:172.16.0.3 - - [21/Sep/2024 23:11:18] "GET /comment HTTP/1.1" 401 -
+INFO:app:Request: GET http://localhost:5051/comment?q=%3Ciframe%20src%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E%3C/iframe%
+3E Headers: {'User-Agent': 'SQLInjectTool/2.0'} Body:
+INFO:werkzeug:10.0.0.20 - - [22/Sep/2024 07:43:18] "GET /profile HTTP/1.1" 401 -
+INFO:app:Request: GET http://localhost:5051/profile?q=%3Cimg%20src%3Dx%20onerror%3Dalert%28%22XSS%22%29%3E Headers: {'User-Ag
+ent': 'Mozilla/5.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2024 08:47:18] "POST /profile HTTP/1.1" 500 -
+INFO:app:Request: POST http://localhost:5051/profile?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E Headers: {'User-Agent':
+'SQLInjectTool/2.0'} Body: b'comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E'
+INFO:werkzeug:10.0.0.2 - - [21/Sep/2024 21:01:18] "POST /comment HTTP/1.1" 500 -
+INFO:app:Request: POST http://localhost:5051/comment?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E Headers: {'User-Agent':
+'TraversalTester/3.0'} Body: b'comment=%3Cimg%20src%3Dx%20onerror%3Dalert%28%22XSS%22%29%3E'
+INFO:werkzeug:10.0.0.2 - - [22/Sep/2024 03:50:18] "POST /search HTTP/1.1" 401 -
+INFO:app:Request: POST http://localhost:5051/search?q=%3Cimg%20src%3Dx%20onerror%3Dalert%28%22XSS%22%29%3E Headers: {'User-Ag
+ent': 'SQLInjectTool/2.0'} Body: b'comment=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E'
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2024 06:58:18] "GET /profile HTTP/1.1" 403 -
+INFO:app:Request: GET http://localhost:5051/profile?q=%3Ciframe%20src%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E%3C/iframe%
+3E Headers: {'User-Agent': 'AttackBot/1.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2024 18:57:18] "GET /search HTTP/1.1" 403 -
+INFO:app:Request: GET http://localhost:5051/search?q=%3Ciframe%20src%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E%3C/iframe%3
+E Headers: {'User-Agent': 'SQLInjectTool/2.0'} Body:
+INFO:werkzeug:10.0.0.2 - - [21/Sep/2024 16:37:18] "GET /comment HTTP/1.1" 401 -
+INFO:app:Request: GET http://localhost:5051/comment?q=%3Cbody%20onload%3Dalert%28%22XSS%22%29%3E Headers: {'User-Agent': 'SQL
+InjectTool/2.0'} Body:
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2024 16:39:18] "GET /search HTTP/1.1" 401 -
+INFO:app:Request: GET http://localhost:5051/search?q=%3Cscript%3Ealert%28%22XSS%22%29%3C/script%3E Headers: {'User-Agent': 'A
+
+
